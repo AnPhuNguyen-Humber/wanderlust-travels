@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wanderlust Travels — Explore the World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="logo">Wanderlust<span>Travels</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="cta" href="#contact">Book Now</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Toggle menu">☰</button>
+    </nav>
+
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <h1 class="fade-in">Find your next adventure</h1>
+        <p class="fade-in delay-1">Personalized trips, unforgettable memories. Travel with confidence.</p>
+        <div class="hero-actions fade-in delay-2">
+          <a class="btn primary" href="#destinations">Explore Destinations</a>
+          <a class="btn ghost" href="#about">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image slide-in delay-1" aria-hidden="true">
+        <img src="https://picsum.photos/800/500?travel=1" alt="Scenic travel" />
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="destinations" class="container section">
+      <h2 class="section-title">Popular Destinations</h2>
+      <p class="section-sub">Hand-picked places for 2025 — beaches, cities, and nature escapes.</p>
+
+      <div class="cards">
+        <article class="card zoom">
+          <img src="https://picsum.photos/400/260?travel=2" alt="Destination 1">
+          <div class="card-body">
+            <h3>Maldives Escape</h3>
+            <p>Overwater bungalows, crystal-clear lagoons, and pure relaxation.</p>
+            <a class="btn small" href="#offers">View Offers</a>
+          </div>
+        </article>
+
+        <article class="card zoom">
+          <img src="https://picsum.photos/400/260?travel=3" alt="Destination 2">
+          <div class="card-body">
+            <h3>European Cities</h3>
+            <p>Culture, cuisine, and cobblestone streets waiting to be explored.</p>
+            <a class="btn small" href="#offers">View Offers</a>
+          </div>
+        </article>
+
+        <article class="card zoom">
+          <img src="https://picsum.photos/400/260?travel=4" alt="Destination 3">
+          <div class="card-body">
+            <h3>Mountain Retreats</h3>
+            <p>Hikes, cabins, and crisp alpine air for slow travel.</p>
+            <a class="btn small" href="#offers">View Offers</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="offers" class="container section alt">
+      <h2 class="section-title">Limited Time Offers</h2>
+      <div class="offers-grid">
+        <div class="offer pulse">
+          <h3>Save 20% — Summer Packages</h3>
+          <p>Book by June 30 and get special discounts on selected hotels and tours.</p>
+          <a class="btn small" href="#contact">Redeem</a>
+        </div>
+        <div class="offer">
+          <h3>Group Travel Deals</h3>
+          <p>Group bookings enjoy flexible cancellation and added perks.</p>
+          <a class="btn small" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2 class="section-title">About Wanderlust</h2>
+      <div class="about-grid">
+        <p>Wanderlust Travels is a boutique travel agency focusing on curated experiences. We combine local expertise with personalized planning to craft trips you'll never forget.</p>
+        <ul>
+          <li>Custom itineraries</li>
+          <li>24/7 support while traveling</li>
+          <li>Eco-friendly and sustainable options</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact">
+      <h2 class="section-title">Get in touch</h2>
+      <form class="contact-form" onsubmit="return false;">
+        <label>
+          <span>Name</span>
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Destination</span>
+          <input type="text" placeholder="Where do you want to go?">
+        </label>
+        <button class="btn primary" type="submit">Request Quote</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Wanderlust Travels</h4>
+        <p>Explore — Dream — Discover</p>
+      </div>
+      <nav>
+        <ul class="footer-links">
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p>&copy; 2025 Wanderlust Travels</p>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // Simple mobile nav toggle
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+</script>
+</body>
+</html>
